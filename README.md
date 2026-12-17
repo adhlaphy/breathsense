@@ -5,6 +5,7 @@
 **Approach:** Commercial metal-oxide sensors first (BME688, SHT31, then Figaro TGS1820), with our own calibration, humidity correction and analysis in Python.
 
 **Status:** Phase 0 started 24 Nov 2026. Phase 1 runs 14 Dec 2026 to 24 Jan 2027.
+Phase 1 hardware: ESP32 and BME688 received, blink test in progress.
 
 *Research prototype. Self-testing only. Not a medical device.*
 
